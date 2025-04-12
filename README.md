@@ -1,4 +1,5 @@
-# Shared wiki website - CI-CD gloves tool outside glove-box repository
+# Shared wiki website - site isolated from changes -- glove-box and gloves tool
+-- (text) wiki website authenticated with a glove-box design to change the site.
 
 I think that because this project is to be public, the way to have it work  
 is to make the automatic work give isolated, minimal control to the input  
