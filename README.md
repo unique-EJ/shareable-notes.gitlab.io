@@ -1,8 +1,8 @@
 # Shared wiki website - CI-CD gloves tool outside glove-box repository
 
-I think the because this project is to be public, the way to have it work
-is to make the automatic work give isolated, minimal control to the
-input that changes the website wiki page data.
+I think that because this project is to be public, the way to have it work  
+is to make the automatic work give isolated, minimal control to the input  
+that changes the website wiki page data.
 
 One thing to use in scripts is content check-sums (SHA) to know contents have NOT changed.
 Continuous Integration and Continuous Delivery or Continuous Deployment (CI/CD) hidden values
