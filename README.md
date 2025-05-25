@@ -4,7 +4,7 @@ This is a technical security-focused design describing a website of "useful and 
 
 ## The main idea
 
-A "text quote wiki" (collaborative content pages) website authenticated with a "glove-box"-style
+A "text quote wiki" (collaborative content pages) website authenticated with a "glove-box"-style  
 🧤📫 security system (and other editing rules) to limit changes to the useful & functional site quotes.
 
 > A _glovebox_ (or _glove box_) is a sealed container that is designed to allow one to manipulate objects
@@ -22,25 +22,25 @@ I would structure the project to have...
  - the "glove-box machine", a [public group](https://gitlab.com/glove-box-design-isolated-content-text-wiki)
    of all the project storage repositories
    - a repository with the site data sources ("inside isolated glove-box"), I think keeping this ~~the same place~~  
-     in a different place (project repository)~~&nbsp;as~~ to the job code ~~is put in because this for now would be a little project.~~
+     in a different place (project repository)~~&nbsp;as~~ to the job code ~~is put in because this for now would be a little project.~~;
    - a repository of "new data input and access history" to put new request data inside - because the history
-    of web access would be something to keep to help with security - it could be the same as the site data repository.
+    of web access would be something to keep to help with security - it could be the same as the site data repository;
  - the "glove-box automatic Internet-controlled machinery" and "outside of the gloves" -  
    code, with JavaScript and/or Web-Assembly, to show a little wiki website with built-in editor,  
    this calls to GitLab's CI/CD (repository tasks instruction script) pipeline through a CI/CD trigger  
    _(this is an Application Programming Interface accessed on the Internet, authenticated by token text)_,  
-   to let the source of isolated site content data be changed from within the website code if it calls the API
+   to let the source of isolated site content data be changed from within the website code if it calls the API;
  - "within the glove", a task script in the repository that has the CI/CD jobs with configuration file,  
    to run some automatic job pipeline(s) when that GitLab API gets a job request trigger call from the website  
    _( triggers help documentation: https://docs.gitlab.com/ci/triggers/ )_, that job or jobs would use  
    job variables sent to the request to have control over the trigger access, with  
    a register file of unique job request types - minimal access control capabilities (rights) to the isolated  
-   site content, from the security concept of capability based security - an example is on Wikipedia
- - "within the glove box", automatic job code to change the data
+   site content, from the security concept of capability based security - an example is on Wikipedia;
+ - "within the glove box", automatic job code to change the data.
 
 I think that because this project is to be public, to make it secure it would:  
- - have the automatic work give isolated, minimal control to the input that changes data in the website
- - maybe use content check-sums _(SHA)_ in scripts to know other contents have NOT changed
+ - have the automatic work give isolated, minimal control to the input that changes data in the website;
+ - maybe use content check-sums _(SHA)_ in scripts to know other contents have NOT changed.
 
 CI/CD (_Continuous Integration and Continuous Delivery or Continuous Deployment_) variables,  
 hidden password values, are something to use - but _not in this project_ because I'd like to build this 
@@ -56,7 +56,7 @@ So that is the long-term continuing project.
 
 The Source Code Form (of this project work) is subject to the terms of the Mozilla Public License, version 2.0, or subsequent versions.
 
-The MPL-2.0 licensed Covered Software in the Source Code Form 
+The MPL-2.0 licensed Covered Software in the Source Code Form,
 
 is "Incompatible With Secondary Licenses" (to NOT distribute this Covered Software
 under the terms of such licenses of a Larger Work),
