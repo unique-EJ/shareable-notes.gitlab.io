@@ -21,10 +21,10 @@ A "text quote wiki" (collaborative content pages) website authenticated with a "
 I would structure the project to have...  
  - the "glove-box machine", a [public group](https://gitlab.com/glove-box-design-isolated-content-text-wiki)
    of all the project storage repositories
-   - a repository with the site data sources ("inside isolated glove-box"), I think keeping this the same place  
-     (project repository) as the job code is put in because this for now would be a little project.
+   - a repository with the site data sources ("inside isolated glove-box"), I think keeping this ~~the same place~~  
+     in a different place (project repository)~~&nbsp;as~~ to the job code ~~is put in because this for now would be a little project.~~
    - a repository of "new data input and access history" to put new request data inside - because the history
-    of web access would be something to keep to help with security.
+    of web access would be something to keep to help with security - it could be the same as the site data repository.
  - the "glove-box automatic Internet-controlled machinery" and "outside of the gloves" -  
    code, with JavaScript and/or Web-Assembly, to show a little wiki website with built-in editor,  
    this calls to GitLab's CI/CD (repository tasks instruction script) pipeline through a CI/CD trigger  
