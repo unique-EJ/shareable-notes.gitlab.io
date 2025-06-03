@@ -1,8 +1,6 @@
 {
-  "access_control_api_capabilities_register": {
-    "glove-box-design-isolated-content-text-wiki/site-isolated-from-changes": [
-      "request-application-programming-interface-do-test-job",
-      "request-application-programming-interface-do-test-job-2"
-    ]
-  }
+  "glove-box-design-isolated-content-text-wiki:access-control-api-capabilities-register": [
+    "request-application-programming-interface-do-test-job",
+    "request-application-programming-interface-do-test-job-2"
+  ]
 }
