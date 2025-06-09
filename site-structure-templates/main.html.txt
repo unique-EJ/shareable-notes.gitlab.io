@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><!-- A main template to wrap the repeated HTML structure around the wiki website (content).
+  --><head><!-- Head: the document metadata information.
+  --><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="shortcut icon" type="image/png" href="[[VARIABLES:ICON_PNG]]"/>
+    <!-- "robots" attribute: co-operative indexing search engine web crawlers. -->
+    <meta name="robots" content="noarchive, nocache"/><meta name="generator" content="GitLab-hosted project"/>
+    <title>[[VARIABLES:PAGE_NAME]]</title>
+    <meta name="description" content="[[VARIABLES:PAGE_DESCRIPTION]]"/>
+    <meta name="og:title" content="[[VARIABLES:PAGE_NAME]]"/>
+    <meta name="og:description" content="[[VARIABLES:PAGE_DESCRIPTION]]"/>
+    <style>
+[[VARIABLES:PAGE_STYLE_SHEET]]
+
+html, body {
+  display: block !important;
+  margin: 0px !important;
+}
+</style>
+  </head><!--
+  --><body><!--
+    --><noscript>Warning: content that uses JavaScript is un-supported in your browser.</noscript><!--
+    --><div class="page_root">[[VARIABLES:PAGE_CONTENT]]</div><!--
+  --></body><!--
+--></html>
