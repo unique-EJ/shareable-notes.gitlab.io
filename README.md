@@ -2,6 +2,8 @@
 
 This is a technical security-focused design describing a website of "useful and functional" quotations from people.
 
+Nuxt (Web framework with Vue.js) app deployment.
+
 ## The main idea
 
 A "text quote wiki" (collaborative content pages) website authenticated with a "glove-box"-style  
