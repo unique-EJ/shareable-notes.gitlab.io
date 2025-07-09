@@ -1,10 +1,10 @@
 # READ-ME for a Shared wiki website, isolated from changes -- glove-box and gloves tool 🧤📫
 
-This is a technical security-focused design describing a website of "useful and functional" quotations from people.
+This is a technical security-focused design describing a website of "useful and functional" pieces of writing from people - quotations of text or speech; and short notes from people.
 
 ## The main idea
 
-A "text quote wiki" (collaborative content pages) website authenticated with a "glove-box"-style  
+A "text quote wiki" (collaborative, short content pages) website authenticated with a "glove-box"-style  
 🧤📫 security system (and other editing rules) to limit changes to the useful & functional site quotes.
 
 > A _glovebox_ (or _glove box_) is a sealed container that is designed to allow one to manipulate objects
